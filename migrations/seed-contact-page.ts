@@ -29,9 +29,9 @@ const contactCards = [
     _key: 'email',
     type: 'email',
     title: 'Email Us',
-    details: ['ramesh@greenhouseproperty.com', 'support@greenestate.com'],
+    details: ['ramesh@greenhomesproperty.com', 'support@greenestate.com'],
     actionLabel: 'Send Email',
-    actionLink: 'mailto:ramesh@greenhouseproperty.com',
+    actionLink: 'mailto:ramesh@greenhomesproperty.com',
   },
   {
     _key: 'hours',
