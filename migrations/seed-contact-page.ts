@@ -1,7 +1,9 @@
 import {at, createIfNotExists, defineMigration, patch, setIfMissing} from 'sanity/migrate'
 
-const officeMapUrl =
+const mapEmbedUrl =
   'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3890.1525970129046!2d80.0656730751205!3d12.833414087469428!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52f7fad02d1cab%3A0x6a72cf4412509946!2sGreen%20Homes!5e0!3m2!1sen!2sin!4v1753284330618!5m2!1sen!2sin'
+const mapDirectionsUrl =
+  'https://www.google.com/maps/search/?api=1&query=Green%20Homes%20Guduvanchery'
 
 const contactCards = [
   {
@@ -14,8 +16,8 @@ const contactCards = [
       'Chennai - 603 202',
     ],
     actionLabel: 'Get Directions',
-    actionLink: officeMapUrl,
-    embedUrl: officeMapUrl,
+    actionLink: mapDirectionsUrl,
+    embedUrl: mapEmbedUrl,
   },
   {
     _key: 'phone',
@@ -29,7 +31,7 @@ const contactCards = [
     _key: 'email',
     type: 'email',
     title: 'Email Us',
-    details: ['ramesh@greenhomesproperty.com', 'support@greenestate.com'],
+    details: ['ramesh@greenhomesproperty.com'],
     actionLabel: 'Send Email',
     actionLink: 'mailto:ramesh@greenhomesproperty.com',
   },
@@ -39,7 +41,7 @@ const contactCards = [
     title: 'Business Hours',
     details: ['Mon - Fri: 9:00 AM - 6:00 PM', 'Sat - Sun: 10:00 AM - 4:00 PM'],
     actionLabel: 'Schedule Visit',
-    actionLink: 'https://calendar.google.com',
+    actionLink: '/contact?type=site-visit',
   },
 ]
 
